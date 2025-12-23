@@ -1,0 +1,6 @@
+@Desk_reservation_system.Server_HostAddress = http://localhost:5217
+
+GET {{Desk_reservation_system.Server_HostAddress}}/
+Accept: application/json
+
+###
